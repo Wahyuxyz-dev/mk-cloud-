@@ -1,5 +1,5 @@
 import axios from "axios";
 
 export default axios.create({
-  baseURL: "https://mk-cloud-production.up.railway.app",
+  baseURL: "mk-cloud-production-3614f601.up.railway.app",
 });
